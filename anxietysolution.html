@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Calm & Healing</title>
+
+<link rel="stylesheet" href="anxietysolution.css">
+
+</head>
+
+<body>
+
+<div class="overlay">
+
+<div class="container">
+
+    <h1>🌿 Calmness Begins Within You</h1>
+
+    <p class="subtitle">
+        Anxiety may feel overwhelming sometimes, but you are capable of finding peace step by step 💙
+    </p>
+
+    <!-- Solutions Grid -->
+    <div class="solutions">
+
+        <div class="card">
+            <h2>🌬 Deep Breathing</h2>
+            <p>Slow breathing helps calm your nervous system and reduce panic.</p>
+        </div>
+
+        <div class="card">
+            <h2>🧘 Meditation</h2>
+            <p>Spend a few minutes daily focusing on your breath and thoughts peacefully.</p>
+        </div>
+
+        <div class="card">
+            <h2>🎵 Relaxing Music</h2>
+            <p>Soft instrumental or nature sounds can help relax your mind.</p>
+        </div>
+
+        <div class="card">
+            <h2>🚶 Gentle Exercise</h2>
+            <p>Walking, stretching, or yoga can lower stress hormones naturally.</p>
+        </div>
+
+        <div class="card">
+            <h2>😴 Better Sleep</h2>
+            <p>Maintain a healthy sleep schedule to reduce anxious thoughts.</p>
+        </div>
+
+        <div class="card">
+            <h2>☕ Reduce Caffeine</h2>
+            <p>Too much caffeine can increase nervousness and restlessness.</p>
+        </div>
+
+        <div class="card">
+            <h2>📵 Limit Social Media</h2>
+            <p>Taking breaks from screens can help your mind feel lighter.</p>
+        </div>
+
+        <div class="card">
+            <h2>📝 Write Your Thoughts</h2>
+            <p>Journaling helps release worries and organize emotions.</p>
+        </div>
+
+        <div class="card">
+            <h2>🤝 Talk to Someone</h2>
+            <p>Sharing your feelings with trusted people can reduce emotional pressure.</p>
+        </div>
+
+        <div class="card">
+            <h2>👩‍⚕️ Professional Support</h2>
+            <p>If anxiety becomes overwhelming, reaching out to a counselor or therapist can truly help.</p>
+        </div>
+
+    </div>
+
+    <!-- Special Message -->
+    <div class="message">
+        💙 You deserve peace, rest, and kindness — especially from yourself.
+    </div>
+
+    <button onclick="goBack()">⬅ Back</button>
+
+</div>
+</div>
+
+<script>
+
+function goBack() {
+    window.history.back();
+}
+
+let name = localStorage.getItem("userName");
+
+if(name){
+    document.querySelector("h1").innerText = "Stay Calm, " + name + " 💙";
+}
+
+</script>
+
+</body>
+</html>

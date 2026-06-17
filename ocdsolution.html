@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>OCD Support & Healing</title>
+
+<link rel="stylesheet" href="ocdsolution.css">
+
+</head>
+
+<body>
+
+<div class="overlay">
+
+<div class="container">
+
+    <h1>🌿 Finding Balance Beyond OCD</h1>
+
+    <p class="subtitle">
+        OCD can feel exhausting and overwhelming, but with support, patience, and healthy coping strategies, healing is possible 💙
+    </p>
+
+    <!-- Solutions Grid -->
+    <div class="solutions">
+
+        <div class="card">
+            <h2>🧘 Deep Breathing</h2>
+            <p>
+                Slow breathing exercises can help calm intrusive thoughts and reduce anxiety during overwhelming moments.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>🧠 Challenge Repetitive Thoughts</h2>
+            <p>
+                Try reminding yourself that thoughts are not facts. Learning to observe thoughts without reacting immediately can help.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>⏳ Delay Compulsions</h2>
+            <p>
+                If you feel the urge to repeatedly check or clean something, try delaying the action for a few minutes first.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>📝 Journaling</h2>
+            <p>
+                Writing down obsessive thoughts and triggers may help you understand patterns and reduce emotional pressure.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>😴 Healthy Sleep</h2>
+            <p>
+                Regular sleep improves emotional regulation and helps reduce stress that may worsen OCD symptoms.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>📵 Reduce Stress</h2>
+            <p>
+                High stress can intensify obsessive thoughts. Take breaks, relax, and avoid mental overload when possible.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>🚶 Gentle Physical Activity</h2>
+            <p>
+                Walking, yoga, or stretching can reduce anxiety and help calm the nervous system naturally.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>🎵 Relaxing Activities</h2>
+            <p>
+                Listening to calming music, drawing, reading, or spending time in nature may help quiet the mind.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>🤝 Talk to Someone You Trust</h2>
+            <p>
+                Sharing your thoughts with supportive people can reduce feelings of isolation and emotional burden.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>👩‍⚕️ Professional Therapy</h2>
+            <p>
+                OCD often improves with proper therapy such as CBT (Cognitive Behavioral Therapy) and professional guidance.
+            </p>
+        </div>
+
+    </div>
+
+    <!-- Special Message -->
+    <div class="message">
+        💙 Having OCD does not define who you are. Healing takes time, and every small step matters.
+    </div>
+
+    <button onclick="goBack()">⬅ Back</button>
+
+</div>
+</div>
+
+<script>
+
+    function goBack() {
+
+    window.history.back();
+}
+
+let name = localStorage.getItem("userName");
+
+if(name){
+
+    document.querySelector("h1").innerText =
+    "Stay Strong, " + name + " 💙";
+}
+
+</script>
+
+</body>
+</html>

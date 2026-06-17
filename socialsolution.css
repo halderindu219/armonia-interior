@@ -1,0 +1,119 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+
+    background: url('socialphoto1.jpg')
+    no-repeat center center/cover;
+}
+
+/* overlay */
+.overlay {
+
+    background: linear-gradient(
+        to right,
+        rgba(0,0,0,0.75),
+        rgba(0,0,0,0.65)
+    );
+
+    min-height: 100vh;
+
+    padding: 40px 0;
+}
+
+/* container */
+.container {
+
+    max-width: 1000px;
+
+    margin: auto;
+
+    padding: 30px;
+
+    border-radius: 20px;
+
+    background: rgba(255,255,255,0.1);
+
+    backdrop-filter: blur(12px);
+
+    text-align: center;
+
+    color: white;
+}
+
+/* heading */
+h1 {
+    font-size: 32px;
+}
+
+/* subtitle */
+.subtitle {
+
+    margin-bottom: 30px;
+
+    color: #e2e8f0;
+}
+
+/* grid */
+.solutions {
+
+    display: grid;
+
+    grid-template-columns:
+    repeat(auto-fit, minmax(220px, 1fr));
+
+    gap: 20px;
+}
+
+/* cards */
+.card {
+
+    padding: 20px;
+
+    border-radius: 15px;
+
+    background: rgba(255,255,255,0.2);
+
+    transition: 0.3s;
+}
+
+/* hover */
+.card:hover {
+
+    transform:
+    translateY(-5px)
+    scale(1.03);
+}
+
+/* message */
+.message {
+
+    margin-top: 30px;
+
+    font-size: 18px;
+}
+
+/* button */
+button {
+
+    margin-top: 25px;
+
+    padding: 12px 20px;
+
+    border: none;
+
+    background: #0F4C5C;
+
+    color: white;
+
+    border-radius: 10px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+/* hover */
+button:hover {
+
+    background: #C6A85E;
+}

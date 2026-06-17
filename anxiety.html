@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Anxiety Test</title>
+
+<link rel="stylesheet" href="anxiety.css">
+
+</head>
+
+<body>
+
+<div class="overlay">
+
+<div class="container">
+
+    <h1>Anxiety Test</h1>
+
+    
+    <div class="quote">
+        “Your mind deserves peace too. Every small step toward understanding yourself matters.”
+    </div>
+
+    <form id="testForm">
+
+        <div class="question">
+            <p>1. In the last three months, have you often worried a lot before you were going to do some activity?</p>
+
+            <div class="options">
+                <button type="button" onclick="selectAnswer(this,'q1',1)">Yes</button>
+                <button type="button" onclick="selectAnswer(this,'q1',0)">No</button>
+            </div>
+        </div>
+
+        <div class="question">
+            <p>2. In the last three months, have you found that it's hard to stop yourself from worrying?</p>
+
+            <div class="options">
+                <button type="button" onclick="selectAnswer(this,'q2',1)">Yes</button>
+                <button type="button" onclick="selectAnswer(this,'q2',0)">No</button>
+            </div>
+        </div>
+
+        <div class="question">
+            <p>3. In the last three months, have you had a lot of headaches?</p>
+
+            <div class="options">
+                <button type="button" onclick="selectAnswer(this,'q3',1)">Yes</button>
+                <button type="button" onclick="selectAnswer(this,'q3',0)">No</button>
+            </div>
+        </div>
+
+        <div class="question">
+            <p>4. In the last three months, have you had a lot of other aches and pains?</p>
+
+            <div class="options">
+                <button type="button" onclick="selectAnswer(this,'q4',1)">Yes</button>
+                <button type="button" onclick="selectAnswer(this,'q4',0)">No</button>
+            </div>
+        </div>
+
+        <div class="question">
+            <p>5. In the last 3 months, has being worried made it difficult for you to do your work, take care of things at home, or get along with other people?</p>
+
+            <div class="options">
+                <button type="button" onclick="selectAnswer(this,'q5',1)">Yes</button>
+                <button type="button" onclick="selectAnswer(this,'q5',0)">No</button>
+            </div>
+        </div>
+
+        <div class="question">
+            <p>6. Are you the kind of person who is often very tense or who finds it very hard to relax?</p>
+
+            <div class="options">
+                <button type="button" onclick="selectAnswer(this,'q6',1)">Yes</button>
+                <button type="button" onclick="selectAnswer(this,'q6',0)">No</button>
+            </div>
+        </div>
+
+        <div class="question">
+            <p>7. Feeling afraid, as if something awful might happen?</p>
+
+            <div class="options">
+                <button type="button" onclick="selectAnswer(this,'q7',1)">Yes</button>
+                <button type="button" onclick="selectAnswer(this,'q7',0)">No</button>
+            </div>
+        </div>
+
+        <div class="question">
+            <p>8. Worrying too much about different things?</p>
+
+            <div class="options">
+                <button type="button" onclick="selectAnswer(this,'q8',1)">Yes</button>
+                <button type="button" onclick="selectAnswer(this,'q8',0)">No</button>
+            </div>
+        </div>
+
+        <button type="button" class="submit-btn" onclick="calculateScore()">
+            Submit
+        </button>
+
+    </form>
+
+    <div id="result"></div>
+
+</div>
+</div>
+
+<script>
+
+    let answers = {};
+
+function selectAnswer(btn, question, value) {
+
+    answers[question] = value;
+
+    let buttons = btn.parentElement.querySelectorAll("button");
+
+    buttons.forEach(b => b.classList.remove("selected"));
+
+    btn.classList.add("selected");
+}
+
+function calculateScore() {
+
+    if (Object.keys(answers).length < 8) {
+        alert("Please answer all questions 😊");
+        return;
+    }
+
+    let score = 0;
+
+    for (let key in answers) {
+        score += answers[key];
+    }
+
+    let result = "";
+
+    if (score <= 2) {
+        result = "Low signs of anxiety 🙂";
+    }
+
+    else if (score <= 5) {
+        result = "Moderate signs of anxiety ⚠️";
+    }
+
+    else {
+        result = "High signs of anxiety. Please take care of yourself ❤️";
+
+        setTimeout(() => {
+            window.location.href = "anxietysolution.html";
+        }, 2000);
+    }
+
+    document.getElementById("result").innerText = result;
+}
+
+</script>
+
+</body>
+</html>

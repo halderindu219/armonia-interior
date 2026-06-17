@@ -1,0 +1,180 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+
+    background: url('addictionphoto.jpg')
+    no-repeat center center/cover;
+}
+
+/* overlay */
+.overlay {
+
+    background: rgba(0,0,0,0.55);
+
+    min-height: 100vh;
+
+    padding: 40px 0;
+}
+
+/* container */
+.container {
+
+    max-width: 850px;
+
+    margin: auto;
+
+    padding: 30px;
+
+    border-radius: 15px;
+
+    background: rgba(255,255,255,0.2);
+
+    backdrop-filter: blur(10px);
+
+    animation: fadeIn 1s ease-in;
+}
+
+/* animation */
+@keyframes fadeIn {
+
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* heading */
+h1 {
+    text-align: center;
+    color: white;
+}
+
+/* quote */
+.quote {
+
+    text-align: center;
+
+    font-style: italic;
+
+    margin-bottom: 25px;
+
+    color: #f1f1f1;
+}
+
+/* question card */
+.question {
+
+    margin-bottom: 20px;
+
+    padding: 15px;
+
+    border-radius: 12px;
+
+    background: rgba(255,255,255,0.25);
+
+    backdrop-filter: blur(6px);
+
+    transition: 0.3s;
+}
+
+.question:hover {
+    transform: scale(1.02);
+}
+
+/* question text */
+.question p {
+
+    color: white;
+
+    font-weight: 600;
+}
+
+/* select */
+select {
+
+    width: 100%;
+
+    padding: 10px;
+
+    border-radius: 8px;
+
+    border: none;
+
+    margin-top: 10px;
+}
+
+/* options */
+.options {
+    margin-top: 10px;
+}
+
+/* buttons */
+.options button {
+
+    margin-right: 10px;
+
+    padding: 8px 18px;
+
+    border: none;
+
+    border-radius: 20px;
+
+    cursor: pointer;
+
+    background: rgba(255,255,255,0.7);
+
+    color: #0F4C5C;
+
+    transition: 0.3s;
+}
+
+/* hover */
+.options button:hover {
+
+    background: #0F4C5C;
+
+    color: white;
+}
+
+/* selected */
+.selected {
+
+    background: #0F4C5C ;
+
+    color: white;
+}
+
+/* submit */
+.submit-btn {
+
+    width: 100%;
+
+    padding: 12px;
+
+    background: #0F4C5C;
+
+    color: white;
+
+    border: none;
+
+    border-radius: 10px;
+
+    cursor: pointer;
+}
+
+/* result */
+#result {
+
+    margin-top: 20px;
+
+    text-align: center;
+
+    font-weight: bold;
+
+    color: white;
+}

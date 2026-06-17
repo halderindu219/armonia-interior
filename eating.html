@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Eating Disorder Test</title>
+
+<link rel="stylesheet" href="eating.css">
+
+</head>
+
+<body>
+
+<div class="overlay">
+
+<div class="container">
+
+    <h1>Eating Disorder Test</h1>
+
+    <!-- Quote -->
+    <div class="quote">
+        “Your relationship with food and your body matters. Be gentle with yourself 💙”
+    </div>
+
+    <form id="testForm">
+
+        <!-- Question 1 -->
+        <div class="question">
+            <p>1. How much more or less do you feel you worry about your weight and body shape than other people your age?</p>
+
+            <div class="options">
+                <button type="button" onclick="selectAnswer(this,'q1',3)">A lot</button>
+
+                <button type="button" onclick="selectAnswer(this,'q1',2)">A little</button>
+
+                <button type="button" onclick="selectAnswer(this,'q1',1)">Same as others</button>
+
+                <button type="button" onclick="selectAnswer(this,'q1',0)">Not at all</button>
+            </div>
+        </div>
+
+        <!-- Question 2 -->
+        <div class="question">
+            <p>2. How afraid are you of gaining 5 kgs?</p>
+
+            <div class="options">
+                <button type="button" onclick="selectAnswer(this,'q2',3)">Very afraid</button>
+
+                <button type="button" onclick="selectAnswer(this,'q2',2)">A little afraid</button>
+
+                <button type="button" onclick="selectAnswer(this,'q2',1)">Not much</button>
+
+                <button type="button" onclick="selectAnswer(this,'q2',0)">Not at all</button>
+            </div>
+        </div>
+
+        <!-- Question 3 -->
+        <div class="question">
+            <p>3. When was the last time you went on a diet?</p>
+
+            <div class="options">
+                <button type="button" onclick="selectAnswer(this,'q3',3)">Recently</button>
+
+                <button type="button" onclick="selectAnswer(this,'q3',2)">A few months ago</button>
+
+                <button type="button" onclick="selectAnswer(this,'q3',1)">Long ago</button>
+
+                <button type="button" onclick="selectAnswer(this,'q3',0)">Never</button>
+            </div>
+        </div>
+
+        <!-- Question 4 -->
+        <div class="question">
+            <p>4. Compared to other things in your life, how important is your weight to you?</p>
+
+            <div class="options">
+                <button type="button" onclick="selectAnswer(this,'q4',3)">Extremely important</button>
+
+                <button type="button" onclick="selectAnswer(this,'q4',2)">Somewhat important</button>
+
+                <button type="button" onclick="selectAnswer(this,'q4',1)">A little important</button>
+
+                <button type="button" onclick="selectAnswer(this,'q4',0)">Not important</button>
+            </div>
+        </div>
+
+        <!-- Question 5 -->
+        <div class="question">
+            <p>5. Do you ever feel too fat or too skinny?</p>
+
+            <div class="options">
+                <button type="button" onclick="selectAnswer(this,'q5',3)">Often</button>
+
+                <button type="button" onclick="selectAnswer(this,'q5',2)">Sometimes</button>
+
+                <button type="button" onclick="selectAnswer(this,'q5',1)">Rarely</button>
+
+                <button type="button" onclick="selectAnswer(this,'q5',0)">Never</button>
+            </div>
+        </div>
+
+        <!-- Question 6 -->
+        <div class="question">
+            <p>6. Do you consume a small amount of food regularly to influence your shape or weight?</p>
+
+            <div class="options">
+                <button type="button" onclick="selectAnswer(this,'q6',3)">Yes, regularly</button>
+
+                <button type="button" onclick="selectAnswer(this,'q6',2)">Sometimes</button>
+
+                <button type="button" onclick="selectAnswer(this,'q6',1)">Rarely</button>
+
+                <button type="button" onclick="selectAnswer(this,'q6',0)">No</button>
+            </div>
+        </div>
+
+        <!-- Question 7 -->
+        <div class="question">
+            <p>7. Do you avoid certain foods because of texture, smell, or consistency?</p>
+
+            <div class="options">
+                <button type="button" onclick="selectAnswer(this,'q7',3)">Yes, a lot</button>
+
+                <button type="button" onclick="selectAnswer(this,'q7',2)">Sometimes</button>
+
+                <button type="button" onclick="selectAnswer(this,'q7',1)">Rarely</button>
+
+                <button type="button" onclick="selectAnswer(this,'q7',0)">No</button>
+            </div>
+        </div>
+
+        <!-- Question 8 -->
+        <div class="question">
+            <p>8. Are you currently in treatment for an eating disorder?</p>
+
+            <div class="options">
+                <button type="button" onclick="selectAnswer(this,'q8',3)">Yes</button>
+
+                <button type="button" onclick="selectAnswer(this,'q8',0)">No</button>
+            </div>
+        </div>
+
+        <button type="button" class="submit-btn" onclick="calculateScore()">
+            Submit
+        </button>
+
+    </form>
+
+    <div id="result"></div>
+
+</div>
+</div>
+
+<script>
+
+    let answers = {};
+
+function selectAnswer(btn, question, value) {
+
+    answers[question] = value;
+
+    let buttons = btn.parentElement.querySelectorAll("button");
+
+    buttons.forEach(b => b.classList.remove("selected"));
+
+    btn.classList.add("selected");
+}
+
+function calculateScore() {
+
+    if (Object.keys(answers).length < 8) {
+        alert("Please answer all questions 😊");
+        return;
+    }
+
+    let score = 0;
+
+    for (let key in answers) {
+        score += answers[key];
+    }
+
+    let result = "";
+
+    if (score <= 6) {
+
+        result = "Low signs of eating disorder concerns 🙂";
+    }
+
+    else if (score <= 14) {
+
+        result = "Moderate concerns related to eating habits ⚠️";
+    }
+
+    else {
+
+        result = "High signs of eating disorder concerns. Please seek support 💙";
+
+        setTimeout(() => {
+
+            window.location.href = "eatingsolution.html";
+
+        }, 2000);
+    }
+
+    document.getElementById("result").innerText = result;
+}
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,215 @@
+:root {
+    --deep-teal: #0F4C5C;
+    --lavender: #A89CC8;
+    --soft-gold: #C6A85E;
+    --off-white: #F8F9FB;
+    --dark-text: #1f2d3d;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: var(--off-white);
+    color: #1f5da1;
+    line-height: 1.6;
+}
+
+/* NAVBAR */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: white;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.logo {
+    font-size: 20px;
+    letter-spacing: 2px;
+    font-weight: 600;
+    color: var(--deep-teal);
+}
+
+.logo span {
+    font-size: 12px;
+    display: block;
+    letter-spacing: 3px;
+    color: var(--lavender);
+}
+
+nav button {
+    padding: 10px 18px;
+    border: none;
+    background: var(--deep-teal);
+    color: white;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+nav button:hover {
+    background: var(--lavender);
+}
+
+.middle {
+    position: relative;  /* 👈 important */
+
+    min-height: 100vh;
+    padding: 100px 10%;
+
+    background: linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.2)),
+                url("photo1edited.jpeg");
+
+    background-size: cover;
+    background-position: left center;
+    background-repeat: no-repeat;
+}
+
+
+.middle-box {
+    position: absolute;
+
+   top: 35%;
+   right: 0.5%;
+
+    transform: translateY(-50%); 
+    max-width: 750px;
+    background: transparent;
+    padding: 40px;
+    border-radius: 25px;
+
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    backdrop-filter: none;
+     transition: all 0.4s ease-in-out;
+}
+
+.middle-box:hover {
+    box-shadow: 0 0 25px rgba(255,255,255,0.6),
+                0 20px 40px rgba(0,0,0,0.3);
+}
+
+
+.middle-box h1 {
+    font-size: 42px;
+    color: #2c6e7f;
+    margin-bottom: 20px;
+}
+
+.middle-box p {
+    font-size: 18px;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.cta {
+    margin-top: 25px;
+    padding: 12px 28px;
+    background: var(--soft-gold);
+    border: none;
+    border-radius: 25px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.cta:hover {
+    background: var(--deep-teal);
+}
+/* CHECKER SECTION */
+.checker {
+    background: white;
+    margin: 50px auto;
+    padding: 40px;
+    max-width: 600px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+    text-align: center;
+}
+
+.checker h2 {
+    margin-bottom: 20px;
+    color: var(--deep-teal);
+}
+
+.moods button {
+    margin: 10px;
+    padding: 12px 20px;
+    border-radius: 25px;
+    border: 1px solid var(--lavender);
+    background: transparent;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.moods button:hover {
+    background: var(--lavender);
+    color: white;
+}
+
+.result {
+    margin-top: 20px;
+    font-weight: 500;
+    color: var(--deep-teal);
+}
+
+
+
+.modal {
+    display: none;
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.6);
+    top: 0;
+    left: 0;
+}
+
+.modal-content {
+    background: white;
+    width: 300px;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    margin: 100px auto;
+}
+
+.modal button {
+    margin: 10px;
+    padding: 10px;
+    border: none;
+    background: #A89CC8;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.modal input {
+    padding: 10px;
+    width: 80%;
+    margin-top: 10px;
+}
+
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 30px;
+    margin-top: 50px;
+    font-size: 14px;
+    color: #ffffff;
+    letter-spacing: 1px;
+    background: #0F4C5C; 
+}
+
+
+footer:hover {
+    background: #0c3b47;
+    transition: 0.3s;
+}

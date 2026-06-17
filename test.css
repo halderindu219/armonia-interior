@@ -1,0 +1,99 @@
+/* body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #0F4C5C, #A89CC8);
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    text-align: center;
+    margin-top: 80px;
+    color: white;
+}
+
+h1 {
+    margin-bottom: 10px;
+}
+
+.test-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    padding: 40px;
+}
+
+button {
+    padding: 20px;
+    font-size: 16px;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+    background: white;
+    color: #0F4C5C;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #C6A85E;
+    color: white;
+    transform: scale(1.05);
+} */
+
+
+
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #0F4C5C, #A89CC8);
+    margin: 0;
+    padding: 0;
+}
+
+/* container */
+.container {
+    text-align: center;
+    margin-top: 60px;
+    color: white;
+}
+
+/* heading */
+h1 {
+    margin-bottom: 10px;
+}
+
+p {
+    margin-bottom: 30px;
+}
+
+/* grid → 1 column (one by one) */
+.test-grid {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+/* button style */
+.test-grid button {
+    width: 300px;
+    padding: 15px;
+    font-size: 16px;
+
+    border: none;
+    border-radius: 15px;
+
+    background: rgba(255, 255, 255, 0.9);
+    color: #0F4C5C;
+
+    cursor: pointer;
+    transition: 0.3s;
+
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* hover effect */
+.test-grid button:hover {
+    background: #C6A85E;
+    color: white;
+    transform: translateY(-5px) scale(1.03);
+}

@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Bipolar Test</title>
+
+<link rel="stylesheet" href="bipolar.css">
+
+</head>
+
+<body>
+
+<div class="overlay">
+
+<div class="container">
+
+    <h1>Bipolar Test</h1>
+
+    <!-- Quote -->
+    <div class="quote">
+        “Mood changes can feel confusing, but understanding them is the first step toward support and balance 💙”
+    </div>
+
+    <form id="testForm">
+
+        <!-- Question 1 -->
+        <div class="question">
+            <p>1. Have there ever been times when you felt so good or hyper that people thought you were not your normal self?</p>
+
+            <div class="options">
+                <button type="button"
+                onclick="selectAnswer(this,'q1',1)">Yes</button>
+
+                <button type="button"
+                onclick="selectAnswer(this,'q1',0)">No</button>
+            </div>
+        </div>
+
+        <!-- Question 2 -->
+        <div class="question">
+            <p>2. Were you so irritable that you shouted at people or started arguments?</p>
+
+            <div class="options">
+                <button type="button"
+                onclick="selectAnswer(this,'q2',1)">Yes</button>
+
+                <button type="button"
+                onclick="selectAnswer(this,'q2',0)">No</button>
+            </div>
+        </div>
+
+        <!-- Question 3 -->
+        <div class="question">
+            <p>3. Did you feel much more self-confident than usual?</p>
+
+            <div class="options">
+                <button type="button"
+                onclick="selectAnswer(this,'q3',1)">Yes</button>
+
+                <button type="button"
+                onclick="selectAnswer(this,'q3',0)">No</button>
+            </div>
+        </div>
+
+        <!-- Question 4 -->
+        <div class="question">
+            <p>4. Did you get much less sleep than usual and still not feel tired?</p>
+
+            <div class="options">
+                <button type="button"
+                onclick="selectAnswer(this,'q4',1)">Yes</button>
+
+                <button type="button"
+                onclick="selectAnswer(this,'q4',0)">No</button>
+            </div>
+        </div>
+
+        <!-- Question 5 -->
+        <div class="question">
+            <p>5. Did thoughts race through your head or feel impossible to slow down?</p>
+
+            <div class="options">
+                <button type="button"
+                onclick="selectAnswer(this,'q5',1)">Yes</button>
+
+                <button type="button"
+                onclick="selectAnswer(this,'q5',0)">No</button>
+            </div>
+        </div>
+
+        <!-- Question 6 -->
+        <div class="question">
+            <p>6. Were you easily distracted and unable to stay focused?</p>
+
+            <div class="options">
+                <button type="button"
+                onclick="selectAnswer(this,'q6',1)">Yes</button>
+
+                <button type="button"
+                onclick="selectAnswer(this,'q6',0)">No</button>
+            </div>
+        </div>
+
+        <!-- Question 7 -->
+        <div class="question">
+            <p>7. Did you do things that felt risky, excessive, or unusual for you?</p>
+
+            <div class="options">
+                <button type="button"
+                onclick="selectAnswer(this,'q7',1)">Yes</button>
+
+                <button type="button"
+                onclick="selectAnswer(this,'q7',0)">No</button>
+            </div>
+        </div>
+
+        <!-- Question 8 -->
+        <div class="question">
+            <p>8. Have any blood relatives had bipolar disorder or manic-depressive illness?</p>
+
+            <div class="options">
+                <button type="button"
+                onclick="selectAnswer(this,'q8',1)">Yes</button>
+
+                <button type="button"
+                onclick="selectAnswer(this,'q8',0)">No</button>
+            </div>
+        </div>
+
+        <!-- Question 9 -->
+        <div class="question">
+            <p>9. Have there been times when you felt you had special abilities or powers that made you better than others?</p>
+
+            <div class="options">
+                <button type="button"
+                onclick="selectAnswer(this,'q9',1)">Yes</button>
+
+                <button type="button"
+                onclick="selectAnswer(this,'q9',0)">No</button>
+            </div>
+        </div>
+
+        <!-- Question 10 -->
+        <div class="question">
+            <p>10. Have there been times when you talked too much or too quickly?</p>
+
+            <div class="options">
+                <button type="button"
+                onclick="selectAnswer(this,'q10',1)">Yes</button>
+
+                <button type="button"
+                onclick="selectAnswer(this,'q10',0)">No</button>
+            </div>
+        </div>
+
+        <button type="button"
+        class="submit-btn"
+        onclick="calculateScore()">
+
+        Submit
+
+        </button>
+
+    </form>
+
+    <div id="result"></div>
+
+</div>
+</div>
+
+<script>
+
+    let answers = {};
+
+function selectAnswer(btn, question, value) {
+
+    answers[question] = value;
+
+    let buttons =
+    btn.parentElement.querySelectorAll("button");
+
+    buttons.forEach(b =>
+    b.classList.remove("selected"));
+
+    btn.classList.add("selected");
+}
+
+function calculateScore() {
+
+    if (Object.keys(answers).length < 10) {
+
+        alert("Please answer all questions 😊");
+
+        return;
+    }
+
+    let score = 0;
+
+    for (let key in answers) {
+
+        score += answers[key];
+    }
+
+    let result = "";
+
+    if (score <= 3) {
+
+        result =
+        "Low signs of bipolar-related symptoms 🙂";
+    }
+
+    else if (score <= 7) {
+
+        result =
+        "Moderate mood-related symptoms ⚠️";
+    }
+
+    else {
+
+        result =
+        "High signs of bipolar-related symptoms. Professional support may help 💙";
+
+        setTimeout(() => {
+
+            window.location.href =
+            "bipolarsolution.html";
+
+        }, 2000);
+    }
+
+    document.getElementById("result").innerText =
+    result;
+}
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Healthy Healing & Support</title>
+
+<link rel="stylesheet" href="eatingsolution.css">
+
+</head>
+
+<body>
+
+<div class="overlay">
+
+<div class="container">
+
+    <h1>🌿 Healing Your Relationship With Food & Yourself</h1>
+
+    <p class="subtitle">
+        Recovery is not about perfection — it’s about learning to care for yourself with patience and kindness 💙
+    </p>
+
+    <!-- Solutions Grid -->
+    <div class="solutions">
+
+        <div class="card">
+            <h2>🥗 Balanced Nutrition</h2>
+            <p>Try eating regular and balanced meals instead of skipping food or overeating.</p>
+        </div>
+
+        <div class="card">
+            <h2>💧 Stay Hydrated</h2>
+            <p>Drinking enough water helps maintain both physical and mental well-being.</p>
+        </div>
+
+        <div class="card">
+            <h2>🧠 Positive Self-Talk</h2>
+            <p>Speak kindly to yourself and avoid negative thoughts about your body.</p>
+        </div>
+
+        <div class="card">
+            <h2>📵 Avoid Harmful Comparisons</h2>
+            <p>Social media comparisons can increase body image stress. Focus on your own journey.</p>
+        </div>
+
+        <div class="card">
+            <h2>🍎 Mindful Eating</h2>
+            <p>Eat slowly and pay attention to your hunger and fullness cues.</p>
+        </div>
+
+        <div class="card">
+            <h2>😴 Healthy Sleep</h2>
+            <p>Good sleep can improve emotional regulation and reduce stress-related eating habits.</p>
+        </div>
+
+        <div class="card">
+            <h2>📝 Journaling</h2>
+            <p>Write down emotions and eating patterns to understand your feelings better.</p>
+        </div>
+
+        <div class="card">
+            <h2>🚶 Gentle Movement</h2>
+            <p>Light exercise like walking or yoga can support both mood and body confidence.</p>
+        </div>
+
+        <div class="card">
+            <h2>🤝 Support System</h2>
+            <p>Talk openly with trusted friends, family, or support groups.</p>
+        </div>
+
+        <div class="card">
+            <h2>👩‍⚕️ Professional Help</h2>
+            <p>A therapist, counselor, or nutrition expert can guide recovery in a healthy way.</p>
+        </div>
+
+    </div>
+
+    <!-- Special Message -->
+    <div class="message">
+        💙 Your worth is not defined by your weight, appearance, or food habits.
+    </div>
+
+    <button onclick="goBack()">⬅ Back</button>
+
+</div>
+</div>
+
+<script>
+
+function goBack() {
+    window.history.back();
+}
+
+let name = localStorage.getItem("userName");
+
+if(name){
+    document.querySelector("h1").innerText =
+    "Take Care of Yourself, " + name + " 💙";
+}
+
+</script>
+
+</body>
+</html>

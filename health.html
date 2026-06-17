@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Armonía Interior by Trivara</title>
+
+<link rel="stylesheet" href="health.css">
+
+</head>
+<body>
+
+<nav>
+    <div class="logo">
+        ARMONÍA INTERIOR
+        <span>by Trivara</span>
+    </div>
+   <button onclick="openModal()">Start Check</button>
+</nav>
+
+<section class="middle">
+      <div class="middle-box">
+    <h1>Your Inner Balance Matters</h1>
+    <p>
+        <b>Armonía Interior</b> is a mental health checker website designed to help users assess 
+        and understand their emotional well-being. It promotes inner balance, awareness, 
+        and self-care through a calm and supportive digital environment.
+    </p>
+    <p>
+        Through carefully structured tests and self-reflection tools, <b>Armonía Interior</b> provides users with insights into their stress levels, emotional patterns, 
+        and overall mental state. The goal is not just to evaluate, but to guide—helping users become more aware of their inner world 
+        and take positive steps toward balance and peace.
+
+    </p>
+
+    <p> 
+        Armonía Interior by Trivara is your safe space to reflect, assess, 
+        and nurture your mental well-being with clarity and compassion.
+    </p>
+    
+    <button class="cta" onclick="scrollToChecker()">Check Your Mood</button>
+    </div>
+</section>
+
+<section class="checker" id="checker">
+    <h2>How are you feeling today?</h2>
+    <div class="moods">
+        <button onclick="checkMood('happy')">😊 Happy</button>
+        <button onclick="checkMood('anxious')">😟 Anxious</button>
+        <button onclick="checkMood('sad')">😔 Sad</button>
+        <button onclick="checkMood('stressed')">😣 Stressed</button>
+        <button onclick="checkMood('calm')">😌 Calm</button>
+    </div>
+    <div class="result" id="result"></div>
+</section>
+
+
+<!-- Modal Start -->
+<div id="modal" class="modal">
+  <div class="modal-content">
+
+    <!-- Step 1 -->
+    <div id="step1">
+      <h2>Select Your Gender</h2>
+      <button onclick="selectGender('Male')">Male</button>
+      <button onclick="selectGender('Female')">Female</button>
+    </div>
+
+    <!-- Step 2 -->
+    <div id="step2" style="display:none;">
+      <h2>Enter Your Name</h2>
+      <input type="text" id="username" placeholder="Your Name">
+      <button onclick="goToTest()">Next</button>
+    </div>
+
+  </div>
+</div>
+<!-- Modal End -->
+
+
+<footer>
+    © 2026 Armonía Interior by Trivara • Mental Health Checker Platform
+</footer>
+
+
+<script src="health.js"></script>
+
+</body>
+</html>

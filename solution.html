@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Healing & Support</title>
+
+<link rel="stylesheet" href="solution.css">
+</head>
+
+<body>
+
+<div class="overlay">
+
+<div class="container">
+
+    <h1>🌿 Your Healing Journey Starts Here</h1>
+
+    <p class="subtitle">
+        You are stronger than you think. Small steps can lead to big changes 💙
+    </p>
+
+    <!-- Solutions Grid -->
+    <div class="solutions">
+
+        <div class="card">
+            <h2>🧘 Mindfulness</h2>
+            <p>Practice meditation or deep breathing daily to calm your mind.</p>
+        </div>
+
+        <div class="card">
+            <h2>🚶 Physical Activity</h2>
+            <p>Go for a walk, stretch, or do light exercise to boost your mood.</p>
+        </div>
+
+        <div class="card">
+            <h2>📝 Journaling</h2>
+            <p>Write your thoughts and feelings to understand yourself better.</p>
+        </div>
+
+        <div class="card">
+            <h2>🤝 Talk to Someone</h2>
+            <p>Share your feelings with a friend, family member, or someone you trust.</p>
+        </div>
+
+        <div class="card">
+            <h2>😴 Healthy Sleep</h2>
+            <p>Maintain a regular sleep schedule to improve emotional balance.</p>
+        </div>
+
+        <div class="card">
+            <h2>🎵 Relaxing Music</h2>
+            <p>Listen to calming music to reduce stress and anxiety.</p>
+        </div>
+
+        <div class="card">
+            <h2>🌞 Sunlight</h2>
+            <p>Spend some time outdoors. Natural light helps improve mood.</p>
+        </div>
+
+        <div class="card">
+            <h2>📵 Digital Detox</h2>
+            <p>Take breaks from social media to avoid mental overload.</p>
+        </div>
+
+        <div class="card">
+            <h2>🎯 Set Small Goals</h2>
+            <p>Achieve small daily goals to build confidence gradually.</p>
+        </div>
+
+        <div class="card">
+            <h2>👩‍⚕️ Professional Help</h2>
+            <p>If needed, talk to a therapist or counselor. You don’t have to go through this alone.</p>
+        </div>
+
+    </div>
+
+    <!-- Special Message -->
+    <div class="message">
+        💙 Remember: Healing takes time. Be kind to yourself.
+    </div>
+
+   
+
+    <button onclick="goBack()">⬅ Back</button>
+
+</div>
+</div>
+
+<script>
+    function goBack() {
+    window.history.back();
+}
+
+let name = localStorage.getItem("userName");
+document.querySelector("h1").innerText = "Stay Strong, " + name + " 💙";
+</script>
+
+</body>
+</html>

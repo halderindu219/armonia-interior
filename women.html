@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Women's Hormonal Health Test</title>
+
+<link rel="stylesheet" href="women.css">
+
+</head>
+
+<body>
+
+<div class="overlay">
+
+<div class="container">
+
+    <h1>Women's Hormonal Health Check</h1>
+
+    <div class="quote">
+        “Your body speaks through symptoms. Listening with care is the first step toward healing 💙”
+    </div>
+
+    <form id="testForm">
+
+        <!-- Questions -->
+
+        <div class="question">
+            <p>1. Feeling high-strung or overly stimulated by environmental triggers?</p>
+
+            <div class="options">
+                <button type="button" onclick="selectAnswer(this,'q1',1)">Yes</button>
+                <button type="button" onclick="selectAnswer(this,'q1',0)">No</button>
+            </div>
+        </div>
+
+        <div class="question">
+            <p>2. Sleeping more than usual but still waking up tired?</p>
+
+            <div class="options">
+                <button type="button" onclick="selectAnswer(this,'q2',1)">Yes</button>
+                <button type="button" onclick="selectAnswer(this,'q2',0)">No</button>
+            </div>
+        </div>
+
+        <div class="question">
+            <p>3. Feeling dizzy when standing up quickly?</p>
+
+            <div class="options">
+                <button type="button" onclick="selectAnswer(this,'q3',1)">Yes</button>
+                <button type="button" onclick="selectAnswer(this,'q3',0)">No</button>
+            </div>
+        </div>
+
+        <div class="question">
+            <p>4. Craving salty foods or crashing after sweets?</p>
+
+            <div class="options">
+                <button type="button" onclick="selectAnswer(this,'q4',1)">Yes</button>
+                <button type="button" onclick="selectAnswer(this,'q4',0)">No</button>
+            </div>
+        </div>
+
+        <div class="question">
+            <p>5. Feeling extreme fatigue after stress or exercise?</p>
+
+            <div class="options">
+                <button type="button" onclick="selectAnswer(this,'q5',1)">Yes</button>
+                <button type="button" onclick="selectAnswer(this,'q5',0)">No</button>
+            </div>
+        </div>
+
+        <div class="question">
+            <p>6. Experiencing increased thirst or urination?</p>
+
+            <div class="options">
+                <button type="button" onclick="selectAnswer(this,'q6',1)">Yes</button>
+                <button type="button" onclick="selectAnswer(this,'q6',0)">No</button>
+            </div>
+        </div>
+
+        <div class="question">
+            <p>7. Getting headaches that improve after eating?</p>
+
+            <div class="options">
+                <button type="button" onclick="selectAnswer(this,'q7',1)">Yes</button>
+                <button type="button" onclick="selectAnswer(this,'q7',0)">No</button>
+            </div>
+        </div>
+
+        <div class="question">
+            <p>8. Overeating or craving carbohydrates frequently?</p>
+
+            <div class="options">
+                <button type="button" onclick="selectAnswer(this,'q8',1)">Yes</button>
+                <button type="button" onclick="selectAnswer(this,'q8',0)">No</button>
+            </div>
+        </div>
+
+        <div class="question">
+            <p>9. Struggling to lose weight despite dieting?</p>
+
+            <div class="options">
+                <button type="button" onclick="selectAnswer(this,'q9',1)">Yes</button>
+                <button type="button" onclick="selectAnswer(this,'q9',0)">No</button>
+            </div>
+        </div>
+
+        <div class="question">
+            <p>10. Having trouble concentrating or staying focused?</p>
+
+            <div class="options">
+                <button type="button" onclick="selectAnswer(this,'q10',1)">Yes</button>
+                <button type="button" onclick="selectAnswer(this,'q10',0)">No</button>
+            </div>
+        </div>
+
+        <div class="question">
+            <p>11. Symptoms getting worse before your period?</p>
+
+            <div class="options">
+                <button type="button" onclick="selectAnswer(this,'q11',1)">Yes</button>
+                <button type="button" onclick="selectAnswer(this,'q11',0)">No</button>
+            </div>
+        </div>
+
+        <div class="question">
+            <p>12. Experiencing changes in your menstrual cycle?</p>
+
+            <div class="options">
+                <button type="button" onclick="selectAnswer(this,'q12',1)">Yes</button>
+                <button type="button" onclick="selectAnswer(this,'q12',0)">No</button>
+            </div>
+        </div>
+
+        <div class="question">
+            <p>13. Experiencing breast tenderness?</p>
+
+            <div class="options">
+                <button type="button" onclick="selectAnswer(this,'q13',1)">Yes</button>
+                <button type="button" onclick="selectAnswer(this,'q13',0)">No</button>
+            </div>
+        </div>
+
+        <div class="question">
+            <p>14. Feeling irritable, emotional, or unlike yourself?</p>
+
+            <div class="options">
+                <button type="button" onclick="selectAnswer(this,'q14',1)">Yes</button>
+                <button type="button" onclick="selectAnswer(this,'q14',0)">No</button>
+            </div>
+        </div>
+
+        <div class="question">
+            <p>15. Having hot flashes or night sweats?</p>
+
+            <div class="options">
+                <button type="button" onclick="selectAnswer(this,'q15',1)">Yes</button>
+                <button type="button" onclick="selectAnswer(this,'q15',0)">No</button>
+            </div>
+        </div>
+
+        <div class="question">
+            <p>16. Trouble sleeping or waking during the night?</p>
+
+            <div class="options">
+                <button type="button" onclick="selectAnswer(this,'q16',1)">Yes</button>
+                <button type="button" onclick="selectAnswer(this,'q16',0)">No</button>
+            </div>
+        </div>
+
+        <div class="question">
+            <p>17. Puffiness around eyes or swelling in legs/ankles?</p>
+
+            <div class="options">
+                <button type="button" onclick="selectAnswer(this,'q17',1)">Yes</button>
+                <button type="button" onclick="selectAnswer(this,'q17',0)">No</button>
+            </div>
+        </div>
+
+        <div class="question">
+            <p>18. Unexplained weight gain in the past year?</p>
+
+            <div class="options">
+                <button type="button" onclick="selectAnswer(this,'q18',1)">Yes</button>
+                <button type="button" onclick="selectAnswer(this,'q18',0)">No</button>
+            </div>
+        </div>
+
+        <div class="question">
+            <p>19. Feeling mentally or physically sluggish?</p>
+
+            <div class="options">
+                <button type="button" onclick="selectAnswer(this,'q19',1)">Yes</button>
+                <button type="button" onclick="selectAnswer(this,'q19',0)">No</button>
+            </div>
+        </div>
+
+        <div class="question">
+            <p>20. Feeling unusually cold most of the time?</p>
+
+            <div class="options">
+                <button type="button" onclick="selectAnswer(this,'q20',1)">Yes</button>
+                <button type="button" onclick="selectAnswer(this,'q20',0)">No</button>
+            </div>
+        </div>
+
+        <!-- AGE -->
+        <div class="question">
+            <p>21. What is your age?</p>
+
+            <select id="age">
+                <option value="">Select Age Group</option>
+                <option>15-20</option>
+                <option>20-25</option>
+                <option>25-30</option>
+                <option>30-35</option>
+                <option>35-40</option>
+                <option>40-45</option>
+                <option>45-50</option>
+            </select>
+        </div>
+
+        <button type="button"
+        class="submit-btn"
+        onclick="calculateScore()">
+
+        Submit
+
+        </button>
+
+    </form>
+
+    <div id="result"></div>
+
+</div>
+</div>
+
+<script>
+
+    let answers = {};
+
+function selectAnswer(btn, question, value) {
+
+    answers[question] = value;
+
+    let buttons =
+    btn.parentElement.querySelectorAll("button");
+
+    buttons.forEach(b =>
+    b.classList.remove("selected"));
+
+    btn.classList.add("selected");
+}
+
+function calculateScore() {
+
+    let age =
+    document.getElementById("age").value;
+
+    if(age === "") {
+
+        alert("Please select your age group 😊");
+
+        return;
+    }
+
+    if (Object.keys(answers).length < 20) {
+
+        alert("Please answer all questions 😊");
+
+        return;
+    }
+
+    let score = 0;
+
+    for (let key in answers) {
+
+        score += answers[key];
+    }
+
+    let result = "";
+
+    if (score <= 5) {
+
+        result =
+        "Low signs of hormonal imbalance 🙂";
+    }
+
+    else if (score <= 12) {
+
+        result =
+        "Moderate hormonal imbalance symptoms ⚠️";
+    }
+
+    else {
+
+        result =
+        "High hormonal imbalance symptoms detected. Self-care and professional support may help 💙";
+
+        setTimeout(() => {
+
+            window.location.href =
+            "womensolution.html";
+
+        }, 2000);
+    }
+
+    document.getElementById("result").innerText =
+    result;
+}
+
+
+</script>
+
+</body>
+</html>

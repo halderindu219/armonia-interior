@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Addiction Recovery & Support</title>
+
+<link rel="stylesheet" href="addictionsolution.css">
+
+</head>
+
+<body>
+
+<div class="overlay">
+
+<div class="container">
+
+    <h1>🌿 Recovery Starts With One Small Step</h1>
+
+    <p class="subtitle">
+        Addiction can affect the mind, emotions, health, and relationships — but healing and recovery are possible with support, patience, and healthy changes 💙
+    </p>
+
+    <!-- Solutions Grid -->
+    <div class="solutions">
+
+        <div class="card">
+            <h2>🧠 Understand Your Triggers</h2>
+            <p>
+                Notice situations, emotions, stress, loneliness, or habits that increase urges or addictive behavior.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>📵 Reduce Temptation</h2>
+            <p>
+                Remove or limit things that encourage addiction, such as harmful apps, cigarettes, alcohol, or gambling platforms.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>🧘 Practice Stress Relief</h2>
+            <p>
+                Deep breathing, meditation, mindfulness, and relaxation exercises can help reduce cravings and emotional pressure.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>🚶 Healthy Daily Routine</h2>
+            <p>
+                Structured routines, regular sleep, exercise, and balanced meals help the brain recover from unhealthy patterns.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>📱 Limit Screen Time</h2>
+            <p>
+                If phone addiction is affecting you, try setting screen-time limits and taking digital detox breaks during the day.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>🚭 Replace Harmful Habits</h2>
+            <p>
+                Replace smoking, alcohol, or unhealthy behaviors with healthier alternatives like hobbies, sports, reading, or music.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>🤝 Talk to Trusted People</h2>
+            <p>
+                Sharing struggles with supportive friends, family, or mentors can reduce isolation and emotional burden.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>🎯 Set Small Goals</h2>
+            <p>
+                Recovery happens step by step. Celebrate small progress instead of expecting instant perfection.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>😴 Improve Sleep & Mental Health</h2>
+            <p>
+                Poor sleep and stress can worsen addiction urges. Rest and emotional care are important parts of recovery.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>👩‍⚕️ Professional Support</h2>
+            <p>
+                Therapists, counselors, support groups, and medical professionals can provide effective recovery guidance and treatment.
+            </p>
+        </div>
+
+    </div>
+
+    <!-- Message -->
+    <div class="message">
+        💙 Recovery is not about being perfect — it’s about choosing yourself again and again, one day at a time.
+    </div>
+
+    <button onclick="goBack()">⬅ Back</button>
+
+</div>
+</div>
+
+<script>
+
+    function goBack() {
+
+    window.history.back();
+}
+
+let name = localStorage.getItem("userName");
+
+if(name){
+
+    document.querySelector("h1").innerText =
+    "Stay Strong, " + name + " 💙";
+}
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Addiction Test</title>
+
+<link rel="stylesheet" href="addiction.css">
+
+</head>
+
+<body>
+
+<div class="overlay">
+
+<div class="container">
+
+    <h1>Addiction Test</h1>
+
+    <div class="quote">
+        “Awareness is the beginning of recovery. Small steps can lead to powerful change 💙”
+    </div>
+
+    <form id="testForm">
+
+        <!-- Question 1 -->
+        <div class="question">
+            <p>1. What substance or behavior are you most concerned about?</p>
+
+            <select id="q1">
+                <option value="">Select One</option>
+                <option>Alcohol</option>
+                <option>Smoking</option>
+                <option>Gambling</option>
+                <option>Phone Addiction</option>
+                <option>Self Harm</option>
+                <option>Other</option>
+            </select>
+        </div>
+
+        <!-- Question 2 -->
+        <div class="question">
+            <p>2. In the last three months, did you drink alcohol or smoke cigarettes/vape products?</p>
+
+            <div class="options">
+                <button type="button"
+                onclick="selectAnswer(this,'q2',1)">Yes</button>
+
+                <button type="button"
+                onclick="selectAnswer(this,'q2',0)">No</button>
+            </div>
+        </div>
+
+        <!-- Question 3 -->
+        <div class="question">
+            <p>3. Did you want to cut back or stop drinking/smoking, but couldn’t?</p>
+
+            <div class="options">
+                <button type="button"
+                onclick="selectAnswer(this,'q3',1)">Yes</button>
+
+                <button type="button"
+                onclick="selectAnswer(this,'q3',0)">No</button>
+            </div>
+        </div>
+
+        <!-- Question 4 -->
+        <div class="question">
+            <p>4. Did drinking or smoking the same amount have less effect than before?</p>
+
+            <div class="options">
+                <button type="button"
+                onclick="selectAnswer(this,'q4',1)">Yes</button>
+
+                <button type="button"
+                onclick="selectAnswer(this,'q4',0)">No</button>
+            </div>
+        </div>
+
+        <!-- Question 5 -->
+        <div class="question">
+            <p>5. Did you continue drinking or smoking despite health problems?</p>
+
+            <div class="options">
+                <button type="button"
+                onclick="selectAnswer(this,'q5',1)">Yes</button>
+
+                <button type="button"
+                onclick="selectAnswer(this,'q5',0)">No</button>
+            </div>
+        </div>
+
+        <!-- Question 6 -->
+        <div class="question">
+            <p>6. Did drinking, smoking, or excessive phone use affect responsibilities?</p>
+
+            <div class="options">
+                <button type="button"
+                onclick="selectAnswer(this,'q6',1)">Yes</button>
+
+                <button type="button"
+                onclick="selectAnswer(this,'q6',0)">No</button>
+            </div>
+        </div>
+
+        <!-- Question 7 -->
+        <div class="question">
+            <p>7. Did you do risky things after drinking or smoking?</p>
+
+            <div class="options">
+                <button type="button"
+                onclick="selectAnswer(this,'q7',1)">Yes</button>
+
+                <button type="button"
+                onclick="selectAnswer(this,'q7',0)">No</button>
+            </div>
+        </div>
+
+        <!-- Question 8 -->
+        <div class="question">
+            <p>8. Did gambling put you in risky situations?</p>
+
+            <div class="options">
+                <button type="button"
+                onclick="selectAnswer(this,'q8',1)">Yes</button>
+
+                <button type="button"
+                onclick="selectAnswer(this,'q8',0)">No</button>
+            </div>
+        </div>
+
+        <!-- Question 9 -->
+        <div class="question">
+            <p>9. Did you need larger bets or more usage to feel excitement?</p>
+
+            <div class="options">
+                <button type="button"
+                onclick="selectAnswer(this,'q9',1)">Yes</button>
+
+                <button type="button"
+                onclick="selectAnswer(this,'q9',0)">No</button>
+            </div>
+        </div>
+
+        <!-- Question 10 -->
+        <div class="question">
+            <p>10. Did you use alcohol, smoking, gambling, or phone use to escape stress or sadness?</p>
+
+            <div class="options">
+                <button type="button"
+                onclick="selectAnswer(this,'q10',1)">Yes</button>
+
+                <button type="button"
+                onclick="selectAnswer(this,'q10',0)">No</button>
+            </div>
+        </div>
+
+        <!-- Question 11 -->
+        <div class="question">
+            <p>11. Do you feel anxious when you cannot use your phone?</p>
+
+            <div class="options">
+                <button type="button"
+                onclick="selectAnswer(this,'q11',1)">Yes</button>
+
+                <button type="button"
+                onclick="selectAnswer(this,'q11',0)">No</button>
+            </div>
+        </div>
+
+        <!-- Question 12 -->
+        <div class="question">
+            <p>12. Do you often lose sleep because of phone use?</p>
+
+            <div class="options">
+                <button type="button"
+                onclick="selectAnswer(this,'q12',1)">Yes</button>
+
+                <button type="button"
+                onclick="selectAnswer(this,'q12',0)">No</button>
+            </div>
+        </div>
+
+        <!-- Question 13 -->
+        <div class="question">
+            <p>13. Do you feel stressed or irritated when you cannot smoke?</p>
+
+            <div class="options">
+                <button type="button"
+                onclick="selectAnswer(this,'q13',1)">Yes</button>
+
+                <button type="button"
+                onclick="selectAnswer(this,'q13',0)">No</button>
+            </div>
+        </div>
+
+        <button type="button"
+        class="submit-btn"
+        onclick="calculateScore()">
+
+        Submit
+
+        </button>
+
+    </form>
+
+    <div id="result"></div>
+
+</div>
+</div>
+
+<script>
+
+    let answers = {};
+
+function selectAnswer(btn, question, value) {
+
+    answers[question] = value;
+
+    let buttons =
+    btn.parentElement.querySelectorAll("button");
+
+    buttons.forEach(b =>
+    b.classList.remove("selected"));
+
+    btn.classList.add("selected");
+}
+
+function calculateScore() {
+
+    let type =
+    document.getElementById("q1").value;
+
+    if(type === "") {
+
+        alert("Please select addiction type 😊");
+
+        return;
+    }
+
+    if (Object.keys(answers).length < 12) {
+
+        alert("Please answer all questions 😊");
+
+        return;
+    }
+
+    let score = 0;
+
+    for (let key in answers) {
+
+        score += answers[key];
+    }
+
+    let result = "";
+
+    if (score <= 4) {
+
+        result =
+        "Low signs of addiction-related behavior 🙂";
+    }
+
+    else if (score <= 8) {
+
+        result =
+        "Moderate signs of addiction ⚠️";
+    }
+
+    else {
+
+        result =
+        "High signs of addiction. Support and healthy changes may help 💙";
+
+        setTimeout(() => {
+
+            window.location.href =
+            "addictionsolution.html";
+
+        }, 2000);
+    }
+
+    document.getElementById("result").innerText =
+    result;
+}
+
+</script>
+
+</body>
+</html>

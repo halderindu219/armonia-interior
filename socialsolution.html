@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Social Anxiety Support</title>
+
+<link rel="stylesheet" href="socialsolution.css">
+
+</head>
+
+<body>
+
+<div class="overlay">
+
+<div class="container">
+
+    <h1>🌿 Building Confidence Step by Step</h1>
+
+    <p class="subtitle">
+        Social anxiety can make everyday interactions feel overwhelming, but healing is possible with patience, self-compassion, and support 💙
+    </p>
+
+    <!-- Solutions Grid -->
+    <div class="solutions">
+
+        <div class="card">
+            <h2>🧘 Practice Deep Breathing</h2>
+            <p>
+                Slow breathing exercises can calm your nervous system before or during stressful social situations.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>🗣 Start With Small Conversations</h2>
+            <p>
+                Begin with simple greetings or short conversations to slowly build social confidence over time.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>🧠 Challenge Negative Thoughts</h2>
+            <p>
+                Social anxiety often creates fear of judgment. Try questioning whether those fears are truly realistic.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>📵 Avoid Overthinking</h2>
+            <p>
+                Replaying conversations repeatedly can increase anxiety. Focus on the present moment instead.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>🚶 Physical Activity</h2>
+            <p>
+                Walking, stretching, yoga, or exercise may reduce stress hormones and improve confidence naturally.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>😴 Healthy Sleep Routine</h2>
+            <p>
+                Good sleep helps emotional balance and can lower anxiety symptoms in social situations.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>🎵 Relaxing Activities</h2>
+            <p>
+                Listening to calming music, reading, art, or journaling can help reduce emotional tension.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>🤝 Spend Time With Supportive People</h2>
+            <p>
+                Safe and understanding people can help you feel more comfortable and accepted socially.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>🌱 Gradual Exposure</h2>
+            <p>
+                Slowly facing feared social situations step by step can help reduce fear over time.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>👩‍⚕️ Professional Therapy</h2>
+            <p>
+                Therapy such as CBT (Cognitive Behavioral Therapy) is often very effective for managing social anxiety.
+            </p>
+        </div>
+
+    </div>
+
+    <!-- Message -->
+    <div class="message">
+        💙 You do not need to become fearless. You only need to believe that you are worthy of connection and understanding.
+    </div>
+
+    <button onclick="goBack()">⬅ Back</button>
+
+</div>
+</div>
+
+<script>
+
+    function goBack() {
+
+    window.history.back();
+}
+
+let name = localStorage.getItem("userName");
+
+if(name){
+
+    document.querySelector("h1").innerText =
+    "You Are Stronger Than You Think, " + name + " 💙";
+}
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Bipolar Support & Healing</title>
+
+<link rel="stylesheet" href="bipolarsolution.css">
+
+</head>
+
+<body>
+
+<div class="overlay">
+
+<div class="container">
+
+    <h1>🌿 Finding Stability & Emotional Balance</h1>
+
+    <p class="subtitle">
+        Bipolar symptoms can feel intense and confusing, but support, routine, and professional care can help bring balance and stability 💙
+    </p>
+
+    <!-- Solutions Grid -->
+    <div class="solutions">
+
+        <div class="card">
+            <h2>😴 Maintain Healthy Sleep</h2>
+            <p>
+                Irregular sleep can worsen mood swings. Try to sleep and wake up at the same time every day.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>🧘 Stress Management</h2>
+            <p>
+                Meditation, breathing exercises, and mindfulness may help calm emotional highs and lows.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>📝 Mood Tracking</h2>
+            <p>
+                Keeping track of mood changes, sleep, and energy levels can help identify emotional patterns early.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>🍎 Balanced Nutrition</h2>
+            <p>
+                Eating healthy meals regularly helps support brain function and emotional stability.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>🚶 Gentle Physical Activity</h2>
+            <p>
+                Walking, stretching, yoga, or light exercise can help reduce stress and improve mood balance.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>📵 Limit Overstimulation</h2>
+            <p>
+                Too much screen time, stress, or overstimulation may intensify emotional instability.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>🎵 Relaxing Activities</h2>
+            <p>
+                Listening to calming music, reading, painting, or spending quiet time outdoors may help soothe the mind.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>🤝 Build a Support System</h2>
+            <p>
+                Trusted friends, family members, or support groups can provide comfort and emotional understanding.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>🚫 Avoid Alcohol & Drugs</h2>
+            <p>
+                Substance use can worsen mood swings and interfere with emotional recovery.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>👩‍⚕️ Professional Treatment</h2>
+            <p>
+                Bipolar disorder often requires professional care such as therapy, counseling, and medical guidance for proper management.
+            </p>
+        </div>
+
+    </div>
+
+    <!-- Message -->
+    <div class="message">
+        💙 You are not your mood swings. Healing and stability are possible with patience, support, and care.
+    </div>
+
+    <button onclick="goBack()">⬅ Back</button>
+
+</div>
+</div>
+
+<script>
+
+    function goBack() {
+
+    window.history.back();
+}
+
+let name = localStorage.getItem("userName");
+
+if(name){
+
+    document.querySelector("h1").innerText =
+    "Stay Balanced, " + name + " 💙";
+}
+
+</script>
+
+</body>
+</html>

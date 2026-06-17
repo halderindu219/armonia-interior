@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Select Test</title>
+
+<link rel="stylesheet" href="test.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1 id="welcome"></h1>
+    <p>Select a Test to Check Your Mental Health</p>
+
+    <div class="test-grid">
+
+        <!-- <button onclick="goToTest('depression.html')">Depression Test</button>
+        <button onclick="goToTest('anxiety.html')">Anxiety Test</button>
+        <button onclick="goToTest('eating.html')">Eating Disorder Test</button>
+        <button onclick="goToTest('ocd.html')">OCD Test</button>
+        <button onclick="goToTest('bipolar.html')">Bipolar Test</button>
+        <button onclick="goToTest('addiction.html')">Addiction Test</button>
+        <button onclick="goToTest('social.html')">Social Anxiety Test</button>
+        <button onclick="goToTest('women.html')">Additional Test for Women</button> -->
+
+        <button onclick="goToTest('depression.html')">🧠 Depression Test</button>
+<button onclick="goToTest('anxiety.html')">😟 Anxiety Test</button>
+<button onclick="goToTest('eating.html')">🍽️ Eating Disorder Test</button>
+<button onclick="goToTest('ocd.html')">🔄 OCD Test</button>
+<button onclick="goToTest('bipolar.html')">⚡ Bipolar Test</button>
+<button onclick="goToTest('addiction.html')">🚫 Addiction Test</button>
+<button onclick="goToTest('social.html')">👥 Social Anxiety Test</button>
+<button onclick="goToTest('women.html')">👩 Additional Test for Women</button>
+
+    </div>
+
+</div>
+
+<script>
+
+    let name = localStorage.getItem("userName");
+
+document.getElementById("welcome").innerText = "Hello, " + name + " 👋";
+
+function goToTest(page) {
+    window.location.href = page;
+}
+
+let gender = localStorage.getItem("gender");
+
+if (gender !== "Female") {
+    document.querySelector("button[onclick=\"goToTest('women.html')\"]").style.display = "none";
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Depression Test</title>
+
+<link rel="stylesheet" href="depression.css">
+</head>
+
+<body>
+
+<div class="overlay">
+
+<div class="container">
+
+    <h1>Depression Test</h1>
+
+    <!-- Quote -->
+    <div class="quote">
+        “You are not alone. Your feelings are valid, and help is always within reach.”
+    </div>
+
+    <form id="testForm">
+
+        <div class="question">
+            <p>1. In the last three months, has there been a time when nothing was fun for you and you just weren't interested in anything?</p>
+            <div class="options">
+                <button type="button" onclick="selectAnswer(this,'q1',1)">Yes</button>
+                <button type="button" onclick="selectAnswer(this,'q1',0)">No</button>
+            </div>
+        </div>
+
+        <div class="question">
+            <p>2. In the last three months, has there been a time when you had less energy than you usually do?</p>
+            <div class="options">
+                <button type="button" onclick="selectAnswer(this,'q2',1)">Yes</button>
+                <button type="button" onclick="selectAnswer(this,'q2',0)">No</button>
+            </div>
+        </div>
+
+        <div class="question">
+            <p>3. In the last three months, has there been a time when you felt you couldn't do anything well or that you weren't as good-looking or as smart as other people?</p>
+            <div class="options">
+                <button type="button" onclick="selectAnswer(this,'q3',1)">Yes</button>
+                <button type="button" onclick="selectAnswer(this,'q3',0)">No</button>
+            </div>
+        </div>
+
+        <div class="question">
+            <p>4. In the last three months, has there been a time when you thought seriously about killing yourself?</p>
+            <div class="options">
+                <button type="button" onclick="selectAnswer(this,'q4',1)">Yes</button>
+                <button type="button" onclick="selectAnswer(this,'q4',0)">No</button>
+            </div>
+        </div>
+
+        <div class="question">
+            <p>5. In the last three months, has there been a time when doing even little things made you feel really tired?</p>
+            <div class="options">
+                <button type="button" onclick="selectAnswer(this,'q5',1)">Yes</button>
+                <button type="button" onclick="selectAnswer(this,'q5',0)">No</button>
+            </div>
+        </div>
+
+        <div class="question">
+            <p>6. In the last three months, has there been a time when you couldn't think as clearly or as fast as usual?</p>
+            <div class="options">
+                <button type="button" onclick="selectAnswer(this,'q6',1)">Yes</button>
+                <button type="button" onclick="selectAnswer(this,'q6',0)">No</button>
+            </div>
+        </div>
+
+        <div class="question">
+            <p>7. In the last three months, has there been a time when you felt very sad, blue, depressed, or down?</p>
+            <div class="options">
+                <button type="button" onclick="selectAnswer(this,'q7',1)">Yes</button>
+                <button type="button" onclick="selectAnswer(this,'q7',0)">No</button>
+            </div>
+        </div>
+
+        <div class="question">
+            <p>8. In the last three months, has there been a time when you were easily annoyed or irritable, or often in a bad mood, so that even little things would make you mad?</p>
+            <div class="options">
+                <button type="button" onclick="selectAnswer(this,'q8',1)">Yes</button>
+                <button type="button" onclick="selectAnswer(this,'q8',0)">No</button>
+            </div>
+        </div>
+
+        <button type="button" class="submit-btn" onclick="calculateScore()">Submit</button>
+
+    </form>
+
+    <div id="result"></div>
+
+</div>
+</div>
+
+<script src="depression.js"></script>
+
+</body>
+</html>
